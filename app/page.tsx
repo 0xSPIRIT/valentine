@@ -64,7 +64,7 @@ interface ValentineProps {
 function Valentine({ clickNo, clickYes, yesSize, noText }: ValentineProps) {
   return (
     <div className="flex flex-col gap-5 bg-white p-8 rounded-3xl drop-shadow-lg/50">
-      <p className={`${luxury.className} text-[5rem]`}> Will you be my valentine? 🌹 </p>
+      <p className={`${luxury.className} text-[5rem] leading-none`}> My dearest Chelsea, <br/> Will you be my valentine? 🌹 </p>
       <div className="flex justify-center">
         <GifPlayer />
       </div>
